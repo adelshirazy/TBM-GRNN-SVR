@@ -81,21 +81,25 @@ Please note that reproducing the exact numerical results may require using the s
 
 ---
 
-## Citation
+## Authors and Contributors
 
-If you use the datasets, MATLAB codes, or other materials provided in this repository, please cite the associated research article:
+The research code and associated computational materials were developed and contributed by:
 
-**Article title:** Prediction of Hard-Rock Tunnel Boring Machine Penetration Rate Using General Regression Neural Network and Support Vector Regression: A Case Study.
+- **Reza Rooki**
+- **Adel Shirazy**
+- **Aref Shirazi**
 
-**Authors:** [Insert authors' names]
+## Citation and DOI
 
-**Journal:** [Insert journal name]
+The computational materials associated with this repository are archived on Zenodo.
 
-**DOI:** [To be added after publication]
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25806346
 
-For citation of the archived software and research materials, please use the Zenodo DOI associated with the corresponding release:
+**GitHub Repository:** https://github.com/adelshirazy/TBM-GRNN-SVR
 
-**Zenodo DOI:** [To be added]
+**Version:** v1.0.0
+
+If you use the codes or computational materials in your research, please cite the associated Zenodo record and acknowledge the contributors.
 
 ---
 
